@@ -118,50 +118,53 @@ function Product() {
         </div>
       </div>
 
-      <div className=" pl-[250px] h-[198px] pr-[250px] flex flex-col gap-[30px]  bg-[#F9F8FB]">
-        <div className=" flex justify-between ">
-          <h3>Comments</h3>
-          <span className="text-[13px]">See All Comments</span>
-        </div>
-        <div className="flex gap-[25px] w-[500px]">
-          <ReviewCard
-            name="Rasta"
-            rating="5"
-            time="1 Day Ago"
-            text="Leaves my skin fresh and super smooth. It’s perfect for daily use!"
-          ></ReviewCard>
-          <ReviewCard></ReviewCard>
-          <ReviewCard></ReviewCard>
-          <ReviewCard></ReviewCard>
-        </div>
-      </div>
-      <div className="h-[656px] pl-[250px] pr-[250px] mt-[100px] flex flex-col gap-[20px]">
-        <div className="flex items-center justify-between">
-          <h3>Similar Items</h3>
-          <div>
-            <IoIosArrowDropleftCircle
-              onClick={scrollLeft}
-              className="w-[28px] h-[28px] cursor-pointer active:text-[white]"
-            />
-            <IoIosArrowDroprightCircle
-              onClick={scrollRight}
-              className="w-[28px] h-[28px] active:text-[white] cursor-pointer transition-100" 
-            />
+      <div className="  h-[198px]  flex flex-col  items-center gap-[30px]  bg-[#F9F8FB]">
+        <div className="w-[1400px] flex flex-col">
+          <div className=" flex justify-between ">
+            <h3>Comments</h3>
+            <span className="text-[13px]">See All Comments</span>
+          </div>
+          <div className="flex gap-[25px] w-[500px]">
+            <ReviewCard
+              name="Rasta"
+              rating="5"
+              time="1 Day Ago"
+              text="Leaves my skin fresh and super smooth. It’s perfect for daily use!"
+            ></ReviewCard>
+            <ReviewCard></ReviewCard>
+            <ReviewCard></ReviewCard>
+            <ReviewCard></ReviewCard>
           </div>
         </div>
-
-        <div className="overflow">
-          <div
-            className="flex gap-[50px] transition-transform duration-300"
-            style={{ transform: `translateX(${position}px)` }}
-          >
-            <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
-            <Card />
+      </div>
+      <div className="h-[656px]  mt-[100px] flex flex-col gap-[20px] items-center">
+        <div className="flex flex-col w-[1400px] ">
+          <div className="flex items-center justify-between">
+            <h3>Similar Items</h3>
+            <div>
+              <IoIosArrowDropleftCircle
+                onClick={scrollLeft}
+                className="w-[28px] h-[28px] cursor-pointer active:text-[white]"
+              />
+              <IoIosArrowDroprightCircle
+                onClick={scrollRight}
+                className="w-[28px] h-[28px] active:text-[white] cursor-pointer transition-100"
+              />
+            </div>
+          </div>
+          <div className="overflow">
+            <div
+              className="flex gap-[50px] transition-transform duration-300"
+              style={{ transform: `translateX(${position}px)` }}
+            >
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+            </div>
           </div>
         </div>
       </div>

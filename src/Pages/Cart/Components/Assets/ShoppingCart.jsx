@@ -8,8 +8,8 @@ function ShoppingCart() {
     <div>
       <Header></Header>
       <div className="h-[1500px] bg-[#F9F8FB] font-poppins flex flex-col items-center">
-        <div className="w-[1500px] ">
-          <div className="h-[200px] flex  mt-[70px] justify-between">
+        <div className="w-[1300px] ">
+          <div className="h-[200px] flex gap-[50px]  mt-[70px] justify-between">
             <div className="w-[800px] flex flex-col gap-[20px]">
               <h2>Shopping Bag</h2>
               <div className="flex justify-between ">

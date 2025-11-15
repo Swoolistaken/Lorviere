@@ -10,7 +10,7 @@ function Header() {
   return (
     <div className='h-[118px] flex items-center justify-center bg-[white]'>
         
-      <div className="gap-[550px] flex justify-center">
+      <div className="gap-[450px] flex justify-center">
         <Link to="/">
                <div className="relative h-[44px] w-[35px]">
         <img
