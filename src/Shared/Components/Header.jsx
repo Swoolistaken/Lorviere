@@ -8,7 +8,9 @@ import { Link } from "react-router-dom";
 
 function Header() {
   return (
-    <div className='h-[118px] flex items-center justify-center bg-[white]'>
+    <div className='h-[118px] flex items-center justify-center bg-[white]'style={{
+    boxShadow: "0px 4px 20px rgba(0, 0, 0, 0.15)"
+  }}>
         
       <div className="gap-[450px] flex justify-center">
         <Link to="/">
@@ -31,8 +33,12 @@ function Header() {
                           <Link to="/Shop" className="text-[#959696] hover:text-[black] transition no-underline">
                             SHOP
                           </Link>
-                          <span className="text-[#959696]">GLOW GUIDE</span>
-                          <span className="text-[#959696]">OUR STORE</span>
+                          <Link to="/Glow" className="text-[#959696] hover:text-[black] transition no-underline">
+                            GLOW GUIDE
+                          </Link>
+                          <Link to="/Our" className="text-[#959696] hover:text-[black] transition no-underline">
+                            OUR STORE
+                          </Link>
                         </div>
               </div>
       

@@ -37,11 +37,15 @@ function Dashboard() {
 
       <div>
         <div className="flex gap-[30px]  justify-center">
-          <Link to="/Shop" className="text-[#959696] hover:text-[black] transition no-underline">
-            SHOP
-          </Link>
-          <span className="text-[#959696]">GLOW GUIDE</span>
-          <span className="text-[#959696]">OUR STORE</span>
+           <Link to="/Shop" className="text-[#959696] hover:text-[black] transition no-underline">
+                                      SHOP
+                                    </Link>
+                                    <Link to="/Glow" className="text-[#959696] hover:text-[black] transition no-underline">
+                                      GLOW GUIDE
+                                    </Link>
+                                    <Link to="/Our" className="text-[#959696] hover:text-[black] transition no-underline">
+                                      OUR STORE
+                                    </Link>
         </div>
       </div>
 
